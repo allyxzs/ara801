@@ -1,0 +1,66 @@
+{
+  "titulo": "O farol de papel",
+  "metaSeg": 40,
+  "fps": 30,
+  "largura": 1920,
+  "altura": 1080,
+  "cenas": [
+    {
+      "id": "abertura",
+      "titulo": "Abertura no quebra-mar",
+      "plano": "plano geral",
+      "locacao": "EXT. QUEBRA-MAR - ENTARDECER",
+      "descricao": "O farol de papel acende sobre as pedras enquanto o céu escurece.",
+      "duracaoSeg": 6,
+      "narracao": "Toda noite, o farol de papel acende para quem volta do mar.",
+      "transicao": "fade"
+    },
+    {
+      "id": "maos",
+      "titulo": "Mãos que dobram",
+      "plano": "close",
+      "locacao": "INT. OFICINA - NOITE",
+      "descricao": "Mãos de Marina dobram a última folha e colam a janelinha do farol.",
+      "narracao": "Marina dobra a última folha, cola a janela e sopra a vela com cuidado de quem guarda um segredo antigo.",
+      "transicao": "dissolve"
+    },
+    {
+      "id": "fala",
+      "titulo": "A promessa",
+      "plano": "plano médio",
+      "locacao": "INT. OFICINA - NOITE",
+      "descricao": "Marina olha para a chama e fala baixinho, como quem reza.",
+      "duracaoSeg": 5,
+      "dialogo": "MARINA: Se a luz apagar, o barco perde o caminho de casa.",
+      "transicao": "corte"
+    },
+    {
+      "id": "aereo",
+      "titulo": "O barco volta",
+      "plano": "aéreo",
+      "locacao": "EXT. BAÍA - NOITE",
+      "descricao": "Vista aérea: o barco risca a água escura seguindo o fio de luz.",
+      "duracaoSeg": 8,
+      "narracao": "E o barco, longe, encontra o fio de luz.",
+      "transicao": "wipe"
+    },
+    {
+      "id": "detalhe",
+      "titulo": "Detalhe da chama",
+      "plano": "detalhe",
+      "locacao": "INT. FAROL DE PAPEL - NOITE",
+      "descricao": "A chama dança atrás do papel encerado, sem fala: só o mar ao fundo.",
+      "transicao": "dissolve"
+    },
+    {
+      "id": "encerramento",
+      "titulo": "Amanhecer",
+      "plano": "plano geral",
+      "locacao": "EXT. QUEBRA-MAR - AMANHECER",
+      "descricao": "O sol nasce, Marina apaga a vela e guarda o farol na caixa de madeira.",
+      "duracaoSeg": 7,
+      "narracao": "Quando o sol nasce, o farol dorme. Amanhã, ele acende de novo.",
+      "transicao": "fade"
+    }
+  ]
+}

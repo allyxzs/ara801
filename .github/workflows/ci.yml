@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Testes
+        run: |
+          chmod +x bin/ara801
+          ./bin/ara801 --version
+          node --test tests/*.test.ts
+      - name: Demonstração determinística
+        run: ./bin/ara801 demo
+      - name: Gráfico determinístico
+        run: |
+          ./bin/ara801 grafico > /tmp/ara801-grafico.svg
+          diff assets/grafico.svg /tmp/ara801-grafico.svg
+      - name: Legendas e planos do exemplo
+        run: |
+          ./bin/ara801 srt exemplo/projeto-demo.json
+          ./bin/ara801 planos --csv exemplo/projeto-demo.json
